@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "description": "Fathom — a bioluminescent deep-sea maze chase that runs entirely in the browser.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/serve.js --dir src --port 4173",
+    "serve": "node scripts/serve.js --dir dist --port 4173 --base /sub/path"
+  },
   "devDependencies": {
     "playwright": "1.61.0"
   }
